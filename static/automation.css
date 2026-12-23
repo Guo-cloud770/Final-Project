@@ -1,0 +1,80 @@
+.auto-layout {display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:start}
+.auto-layout .card {min-width:0;padding:21px 22px}
+.auto-layout [hidden],.auto-layout p:empty {display:none}
+.auto-layout fieldset {min-width:0;margin:0;padding:0;border:0}
+.auto-layout fieldset:disabled {opacity:.62}
+.auto-layout .auto-heading {margin-bottom:20px;min-height:32px;gap:8px}
+.auto-heading h2 {display:flex;align-items:center;gap:8px;margin:0}
+.auto-heading h2 svg {color:var(--blue)}
+.auto-heading>span,.auto-status {color:var(--muted);font-size:12px;white-space:nowrap}
+.auto-heading>span {background:#f4f6fa;border-radius:6px;padding:5px 9px}
+.auto-status {display:inline-flex;align-items:center;gap:6px;margin-right:7px}
+.auto-status::before {content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#b6c0d2}
+.auto-running .auto-status {color:var(--blue)}
+.auto-running .auto-status::before {background:var(--blue);box-shadow:0 0 0 4px #315efb15}
+.auto-fields, .auto-controls {display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.auto-layout label,.auto-instrument>span {display:block;font-size:13px;font-weight:550;color:var(--ink);min-width:0}
+.auto-layout input,.auto-layout select {display:block;min-width:0;margin-top:7px;font-size:14px;font-weight:400;color:var(--ink)}
+.auto-layout select {padding-right:23px;text-overflow:ellipsis}
+.auto-connection .auto-fields,.auto-endpoint {margin-top:14px}
+.auto-endpoint {display:grid;grid-template-columns:100px minmax(0,1fr);gap:15px;align-items:center}
+.auto-layout .auto-hint {color:var(--muted);font-size:12px;line-height:1.65;overflow-wrap:anywhere;margin:8px 0 0}
+.auto-layout .auto-connection {margin-bottom:16px}
+.auto-instrument {margin-bottom:17px}
+.auto-pick {display:flex;align-items:center;justify-content:space-between;gap:6px;padding:11px 12px;width:100%;border:1px solid var(--line);border-radius:10px;margin-top:7px;font-size:13px}
+.auto-pick:hover:not(:disabled) {border-color:var(--blue)}
+.auto-pick span {display:flex;align-items:center;color:var(--muted);gap:6px;min-width:0;overflow-wrap:anywhere;text-align:left}
+.auto-pick strong {color:var(--ink);font-size:14px}
+.auto-pick svg {color:var(--blue);flex-shrink:0}
+.auto-pick b {white-space:nowrap}
+.auto-quote {font-size:11.5px;color:var(--muted);margin-top:6px}
+.auto-parameters {grid-template-columns:1.3fr 1fr 1fr}
+.auto-warning,.auto-issue {color:#b4630a;font-size:12.5px;margin:8px 0 0;line-height:1.7}
+.auto-controls {margin-top:18px}
+.auto-controls .btn {min-height:44px}
+.auto-layout .auto-foot {font-size:12px;line-height:1.7;color:var(--muted);margin:16px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+.auto-intro {display:flex;align-items:center;flex-direction:column;text-align:center;border-radius:12px;background:#f6f8fd;padding:32px 16px;line-height:1.7}
+.auto-intro strong {font-size:16px}
+.auto-intro svg {color:var(--blue);margin-bottom:12px}
+.auto-intro p {color:var(--muted);font-size:13px;max-width:280px;margin:6px 0 0}
+.auto-summary {background:#f4f7ff;border-radius:12px;padding:15px;font-size:13px;line-height:1.55}
+.auto-summary strong {font-size:15px;overflow-wrap:anywhere}
+.auto-summary b {font-weight:600;color:var(--blue);white-space:nowrap}
+.auto-summary p {color:var(--muted);margin:5px 0 12px}
+.auto-summary>div {gap:8px;flex-wrap:wrap}
+.auto-layout .auto-stop {width:100%;margin-top:12px;background:#fff1f3;color:#ce3144}
+.auto-layout .auto-stop:hover {background:#ffe5e8}
+.auto-cancel-note {display:none}
+.auto-running .auto-cancel-note {display:block}
+.auto-events {max-height:398px;overflow:auto;margin-top:12px;overscroll-behavior:contain}
+.auto-log {display:grid;grid-template-columns:auto auto 1fr;align-items:baseline;gap:9px;padding:12px 0;font-size:13px;line-height:1.6;overflow-wrap:anywhere}
+.auto-log+.auto-log {border-top:1px solid var(--line)}
+.auto-log time {font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.auto-log b {font-size:12px;color:var(--muted);font-weight:550}
+.auto-log .auto-error {color:#b4630a}
+.auto-log .auto-filled {color:var(--blue)}
+.auto-log .auto-suggest {color:#814ac4}
+@media(max-width:900px) {
+  .auto-layout {grid-template-columns:minmax(0,1fr);gap:12px}
+  .auto-layout .card {padding:16px}
+  .auto-layout.auto-running .auto-monitor {order:-1}
+  .auto-events {max-height:254px}
+}
+@media(max-width:510px) {
+  .auto-fields,.auto-controls {gap:8px}
+  .auto-layout .card {padding:15px 13px}
+  .auto-layout label,.auto-instrument>span {font-size:12px}
+  .auto-layout input,.auto-layout select {font-size:13px;padding-inline:7px}
+  .auto-layout .auto-heading {margin-bottom:12px}
+  .auto-heading h2 {font-size:16px}
+  .auto-summary {padding:12px}
+  .auto-log {gap:7px}
+  .auto-pick {flex-wrap:wrap}
+  .auto-pick span {font-size:12px;flex-wrap:wrap}
+  .auto-endpoint {grid-template-columns:80px minmax(0,1fr)}
+}
+@media(max-width:430px) {
+  .auto-fields:not(.auto-parameters), .auto-endpoint {grid-template-columns:minmax(0,1fr)}
+  .auto-endpoint {gap:2px}
+  .auto-controls .btn {padding-inline:8px;font-size:13px}
+}

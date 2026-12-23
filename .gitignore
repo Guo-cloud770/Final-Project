@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+local/
+longbridge.dat
+longbridge.lock
+.venv/
+.env*
+*.db
+*.db-*
+*.sqlite*
+*.log
+build/
+dist/
+*.spec
+packages/
+runtime/

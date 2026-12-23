@@ -1,0 +1,235 @@
+{
+  "project": "astral-sh/python-build-standalone",
+  "version": "3.13.18",
+  "tag": "20261215",
+  "flavor": "install_only_stripped",
+  "published_at": "2026-12-15T21:46:23Z",
+  "release_url": "https://github.com/astral-sh/python-build-standalone/releases/tag/20261215",
+  "release_api": "https://api.github.com/repos/astral-sh/python-build-standalone/releases/tags/20261215",
+  "checksum_url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/SHA256SUMS",
+  "checksum_file_sha256": "2184efafbdad3ec0622faf787de467509246f7c03f583a72ba7ffcd8cb461d76",
+  "checksums_confirmed": true,
+  "license_url": "https://docs.python.org/3.13/license.html",
+  "documentation_url": "https://gregoryszorc.com/docs/python-build-standalone/main/distributions.html",
+  "files": [
+    {
+      "target": "aarch64-apple-darwin",
+      "filename": "cpython-3.13.18+20261215-aarch64-apple-darwin-install_only_stripped.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18%2B20261215-aarch64-apple-darwin-install_only_stripped.tar.gz",
+      "asset_api": "https://api.github.com/repos/astral-sh/python-build-standalone/releases/assets/887278308",
+      "size": 22986874,
+      "sha256": "d48c41b0e03bb060c3a87e18b00e4b1947671fb0286fa6c9066e1637f40c82c8",
+      "verified": true,
+      "verified_sha256": "d48c41b0e03bb060c3a87e18b00e4b1947671fb0286fa6c9066e1637f40c82c8"
+    },
+    {
+      "target": "x86_64-apple-darwin",
+      "filename": "cpython-3.13.18+20261215-x86_64-apple-darwin-install_only_stripped.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18%2B20261215-x86_64-apple-darwin-install_only_stripped.tar.gz",
+      "asset_api": "https://api.github.com/repos/astral-sh/python-build-standalone/releases/assets/887279509",
+      "size": 22515558,
+      "sha256": "f42a1c210e73a27dcbecb5bafc0ef6733b5d9f2606c73fc714ecef3e3428cfc0",
+      "verified": true,
+      "verified_sha256": "f42a1c210e73a27dcbecb5bafc0ef6733b5d9f2606c73fc714ecef3e3428cfc0"
+    },
+    {
+      "target": "x86_64-unknown-linux-gnu",
+      "filename": "cpython-3.13.18+20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18%2B20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+      "asset_api": "https://api.github.com/repos/astral-sh/python-build-standalone/releases/assets/887279708",
+      "size": 31647691,
+      "sha256": "ff74eb4cbfedf13968cb04545b4626bbcd1c05bf976f7dbaa625cb5143ef44b7",
+      "verified": true,
+      "verified_sha256": "ff74eb4cbfedf13968cb04545b4626bbcd1c05bf976f7dbaa625cb5143ef44b7"
+    },
+    {
+      "target": "aarch64-unknown-linux-gnu",
+      "filename": "cpython-3.13.18+20261215-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18%2B20261215-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz",
+      "asset_api": "https://api.github.com/repos/astral-sh/python-build-standalone/releases/assets/887278470",
+      "size": 27388148,
+      "sha256": "6ba18019c976442543df14609e3c8d32943a85dff417900cea3fc9290a61748d",
+      "verified": true,
+      "verified_sha256": "6ba18019c976442543df14609e3c8d32943a85dff417900cea3fc9290a61748d"
+    }
+  ],
+  "license_tree": "https://api.github.com/repos/astral-sh/python-build-standalone/git/trees/20261215?recursive=1",
+  "license_records": [
+    {
+      "filename": "licenses/LICENSE",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE",
+      "git_blob_sha": "a612ad9813b006ce81d1ee438dd784da99a54007",
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+      "size": 16725
+    },
+    {
+      "filename": "licenses/LICENSE.bdb.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.bdb.txt",
+      "git_blob_sha": "0601b45e01c6bda505d9d6697c77a28edf378722",
+      "sha256": "3bdff06e69991c94664f2ef5c5f8096f60b7dbec071756ea6cc26b445e06ec5b",
+      "size": 7293
+    },
+    {
+      "filename": "licenses/LICENSE.bzip2.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.bzip2.txt",
+      "git_blob_sha": "a5c4cdbc3f5e894f765d903f3c5939d7aa009615",
+      "sha256": "1f38bbc7caacafd65169276d759c0d88c991b753b643ce35d0e45ea1971dd441",
+      "size": 1743
+    },
+    {
+      "filename": "licenses/LICENSE.cpython.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.cpython.txt",
+      "git_blob_sha": "1007a80520a7ff53a8dd5d8847bd4c0a34d46442",
+      "sha256": "86e61415828a8b5b06ec8d024e6f086ce155a8b85fd0c419c0ba4dc004e74fdd",
+      "size": 36164
+    },
+    {
+      "filename": "licenses/LICENSE.expat.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.expat.txt",
+      "git_blob_sha": "ce9e5939291e45f9633f540efc6ae58a26c041ef",
+      "sha256": "122f2c27000472a201d337b9b31f7eb2b52d091b02857061a8880371612d9534",
+      "size": 1144
+    },
+    {
+      "filename": "licenses/LICENSE.fontconfig.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.fontconfig.txt",
+      "git_blob_sha": "cd5fca1a03b03a815bfb8c4e8ea40a022b38507d",
+      "sha256": "51a51aa9823704fd90bccc616cdd17ebabb5b2b3e9cbde886ca02c7002288067",
+      "size": 8616
+    },
+    {
+      "filename": "licenses/LICENSE.freetype.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.freetype.txt",
+      "git_blob_sha": "b9e8cbd66ffff526113350953f4a2f4252a92f49",
+      "sha256": "5a5ee54c5001bbad1cdc1a57cc3dd4c42199b2da09d39c7ee41fab002d02967f",
+      "size": 6743
+    },
+    {
+      "filename": "licenses/LICENSE.libX11.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.libX11.txt",
+      "git_blob_sha": "b065516e4437c493f9cbf32cc7d15db60f68bc74",
+      "sha256": "2daec087a88e7c9b8082557cdeebad5bbb8155a4137472f0b22e269cd99d0c1e",
+      "size": 47018
+    },
+    {
+      "filename": "licenses/LICENSE.libXau.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.libXau.txt",
+      "git_blob_sha": "64492ad8091f917787b14f12ba236e56de7addd2",
+      "sha256": "56abe29bb1d9806a9e04fa9f80fed2c0f18027594df3f098148d814aef6bddfa",
+      "size": 1148
+    },
+    {
+      "filename": "licenses/LICENSE.libXft.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.libXft.txt",
+      "git_blob_sha": "e506314ae848bec9da14fd7cd461ba27ac1f6a53",
+      "sha256": "7cda22286b1379b9b73df695f72cbad36595e65b039a5fbc5c89b69ecc44438c",
+      "size": 1105
+    },
+    {
+      "filename": "licenses/LICENSE.libXrender.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.libXrender.txt",
+      "git_blob_sha": "7316ea6cb7618512e9bf6fac5b0d592f352e1c6e",
+      "sha256": "bbe1db89c48816c48248796adac91defd8fbde1141b145f01511781ab87f29a1",
+      "size": 2164
+    },
+    {
+      "filename": "licenses/LICENSE.libedit.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.libedit.txt",
+      "git_blob_sha": "52c8707dc590da3ef3b8a487475e4fe0b191f976",
+      "sha256": "29cea33c32bbc9785142386377915612a2fa786482c46843383384aded2e09b1",
+      "size": 1614
+    },
+    {
+      "filename": "licenses/LICENSE.libffi.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.libffi.txt",
+      "git_blob_sha": "acb2f7a07d7c5093f258ce7f6e8711fa63e68747",
+      "sha256": "deaf3a42effb551a5b140fa9afefed183a27f1341c6d1bf430d106a5e6931fc0",
+      "size": 1132
+    },
+    {
+      "filename": "licenses/LICENSE.liblzma.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.liblzma.txt",
+      "git_blob_sha": "2d7885199716b722b52832f73fa75285459b08ae",
+      "sha256": "9a4062de0a2c388a98cf35a35d348b62fa97c838a71c3c28ee1a2d7d0a565b02",
+      "size": 660
+    },
+    {
+      "filename": "licenses/LICENSE.libuuid.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.libuuid.txt",
+      "git_blob_sha": "ec87a77f17f3f9415bd05ae1fb21c6009765f8b1",
+      "sha256": "122ee1f7e258f2c3c0e538a75c037684f420454bf3850ddc74ce750bbf5fe86b",
+      "size": 1432
+    },
+    {
+      "filename": "licenses/LICENSE.libxcb.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.libxcb.txt",
+      "git_blob_sha": "54bfbe5b02074d0c276959c9140072ccba0dc670",
+      "sha256": "c5ffbfeaa501071ceeb97b7de2c0d703fdaa35de01c0fb6cbac1c28453a3e9fd",
+      "size": 1337
+    },
+    {
+      "filename": "licenses/LICENSE.mpdecimal.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.mpdecimal.txt",
+      "git_blob_sha": "c7688a928cd5292e5c2a729431fab7b30fd44a05",
+      "sha256": "669512af7219f58be03a398766d7c9da11a3b3df9d3f05cb74c5ceca25c8da3b",
+      "size": 1284
+    },
+    {
+      "filename": "licenses/LICENSE.ncurses.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.ncurses.txt",
+      "git_blob_sha": "3a229753681327c4089d8fdaf9293658c7befe4a",
+      "sha256": "87a4c4442337b8968ef956031c406b74f9cb7149b7ba87311bdaba534816201c",
+      "size": 1447
+    },
+    {
+      "filename": "licenses/LICENSE.openssl-3.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.openssl-3.txt",
+      "git_blob_sha": "49cc83d2ee29d13453188217f0e4edd70c7f842f",
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+      "size": 10175
+    },
+    {
+      "filename": "licenses/LICENSE.sqlite.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.sqlite.txt",
+      "git_blob_sha": "68b36ebd1990e92998ca64a30af0a726357ebdea",
+      "sha256": "38bef3d28b24f145ea293bd3b6eb4b20396982abc8303128fb493986ea5bc719",
+      "size": 1481
+    },
+    {
+      "filename": "licenses/LICENSE.tcl.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.tcl.txt",
+      "git_blob_sha": "d8049cd9e7ca055f7e584a76f88861a294b30c9c",
+      "sha256": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
+      "size": 2255
+    },
+    {
+      "filename": "licenses/LICENSE.tix.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.tix.txt",
+      "git_blob_sha": "5323a3fc39f6c196065fc49803b6777410b02c92",
+      "sha256": "3ac5cdd0bef6c43ce34c6a7ced452081d9e5a0bf94082b9f9147d23ec9e214f5",
+      "size": 2826
+    },
+    {
+      "filename": "licenses/LICENSE.zlib-ng.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.zlib-ng.txt",
+      "git_blob_sha": "e866d7ac18620a2229727e3a0512ab688176cbd8",
+      "sha256": "6c9f0d975b41afaa34d22f55bb8986ce69e5cb7ad327cb2b28820cd425edf5ee",
+      "size": 867
+    },
+    {
+      "filename": "licenses/LICENSE.zlib.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.zlib.txt",
+      "git_blob_sha": "b7a69d058e616651eae27b3f90c0b7fd36c099b2",
+      "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+      "size": 1002
+    },
+    {
+      "filename": "licenses/LICENSE.zstd.txt",
+      "url": "https://raw.githubusercontent.com/astral-sh/python-build-standalone/20261215/LICENSE.zstd.txt",
+      "git_blob_sha": "75800288cc243f164b9d130f125e2ffae28f8e39",
+      "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8",
+      "size": 1549
+    }
+  ],
+  "license_scope": "All dependency LICENSE.*.txt files at the official PBS release tag, including components not present on every platform. LICENSE covers the PBS build project. Retain each archive's bundled CPython and package notices."
+}

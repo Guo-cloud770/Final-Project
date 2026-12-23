@@ -1,0 +1,36 @@
+.al-panel label {display:block;font-size:13px;font-weight:550;min-width:0;color:var(--ink)}
+.al-panel input,.al-panel select {margin-top:7px;font-weight:400;font-size:14px;text-overflow:ellipsis}
+.al-price {padding:7px 0 13px}
+.al-price strong {font-size:14px}
+.al-inputs {display:grid;grid-template-columns:1fr 1.3fr auto;align-items:end;gap:12px}
+.al-inputs .btn {min-height:44px}
+.al-help {margin:13px 0 17px}
+.al-message {color:var(--blue);font-size:13px}
+.al-message:empty {display:none}
+.al-tabs {padding:13px 0 8px;border-top:1px solid var(--line);margin-top:10px}
+.al-list {max-height:295px;overflow:auto;overscroll-behavior:contain}
+.al-row {display:flex;align-items:center;gap:6px}
+.al-row+.al-row {border-top:1px solid var(--line)}
+.al-item {display:grid;grid-template-columns:minmax(0,1fr) auto;flex:1;gap:5px 10px;padding:12px 0;align-items:baseline}
+.al-item>*:nth-child(even) {text-align:right}
+.al-item>*:nth-child(odd) {overflow-wrap:anywhere}
+.al-item small {font-size:12px;color:var(--muted);font-weight:450;overflow-wrap:anywhere}
+.al-item:hover strong {color:var(--blue)}
+.al-none {color:var(--muted);font-size:13px;text-align:center;padding:24px 6px}
+.al-banner {z-index:98;position:fixed;right:max(14px,calc((100vw - 1184px)/2));top:20px;background:#17243f;color:white;display:flex;gap:4px;align-items:center;max-width:calc(100vw - 28px);border-radius:14px;padding:6px;box-shadow:0 8px 34px #14244730}
+.al-view {display:flex;align-items:center;gap:12px;flex:1;padding:9px 5px 9px 12px}
+.al-view span {display:grid;gap:4px;text-align:left;overflow-wrap:anywhere}
+.al-view small {color:#c3d0ec;font-size:11.5px}
+.al-view:hover small {color:#fff}
+.al-banner .square {color:#c3d0ec}
+.al-banner .square:hover {background:#ffffff1f}
+@media(max-width:500px) {
+  .al-inputs {grid-template-columns:1fr 1fr;gap:9px}
+  .al-inputs select,.al-inputs input {font-size:13px;padding-inline:7px}
+  .al-inputs .btn {grid-column:1/-1;min-height:40px}
+  .al-item {font-size:13px;gap:5px}
+  .al-item small {display:block}
+  .al-panel .segments button {font-size:13px;padding-inline:10px}
+  .al-row .square {width:28px}
+  .al-banner {top:12px}
+}

@@ -1,0 +1,40 @@
+{
+  "id": "/",
+  "name": "潮汐模拟盘",
+  "short_name": "潮汐模拟盘",
+  "lang": "zh-CN",
+  "description": "本机运行的模拟交易练习工具，可查看公开行情并管理独立模拟账户。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#f5f7fb",
+  "icons": [
+    {
+      "src": "/static/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/static/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "/static/icon-maskable.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "自选行情",
+      "url": "/#watch"
+    },
+    {
+      "name": "模拟交易",
+      "url": "/#trade"
+    }
+  ]
+}

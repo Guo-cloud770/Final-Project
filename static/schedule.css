@@ -1,0 +1,112 @@
+.home-head{padding-top:19px;padding-bottom:17px}
+.home-head .update{gap:11px}
+.overview-pending{display:flex;flex-direction:column;justify-content:center;gap:18px}
+.overview-pending.wide-row{grid-column:1/-1}
+.overview-pending .row{gap:12px;line-height:1.65;color:#53647e}
+.overview-pending .spinner,.overview-pending .link{flex-shrink:0}
+.overview-pending .link{margin-left:auto}
+.market-time{display:grid;justify-items:end;gap:4px}
+.market-time .caption{line-height:1.45;font-size:12px;color:#687891}
+.market-time .old-data{color:#ad5a0b}
+.session-button,.market-badge{display:inline-flex;align-items:center;gap:7px}
+.session-button{font-size:13px;line-height:1.4;font-weight:500;color:#57667e}
+.session-button:hover{color:var(--blue)}
+.session-button .ico{color:#8492ac}
+.market-badge{border-radius:7px;color:#945713;background:#fff1d9;padding:4px 9px;font-size:12px;font-weight:600;line-height:1.4}
+.market-badge:before{content:"";width:6px;height:6px;background:#df9129;border-radius:50%;flex-shrink:0}
+.market-badge.state-open{color:#047855;background:#e1f7ef}
+.market-badge.state-open:before{background:#09a678}
+.market-badge.state-unknown{color:#516079;background:#edf1f8}
+.market-badge.state-unknown:before{background:#8492aa}
+.session-strip{margin:14px 0 -8px}
+.idx-name small{margin-left:auto;color:var(--muted);font-weight:400;font-size:11px}
+.index-card .spark{bottom:10%;height:58%}
+.rank-time{margin-bottom:3px;font-size:11.5px}
+.global-list small{grid-column:1/-1;text-align:left;color:var(--muted);font-size:12px}
+.heat-foot .caption{font-size:11.5px;line-height:1.65;white-space:normal}
+.turnover{width:100%;display:grid;gap:9px;border-top:1px solid #e9edf5;padding-top:12px;font-size:12px;color:#6b7890}
+.turnover:hover .link{text-decoration:underline}
+.turnover-metrics{display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:left}
+.turnover-item{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:4px 10px;white-space:nowrap}
+.turnover-item+.turnover-item{border-left:1px solid var(--line);padding-left:18px}
+.turnover-item strong{color:var(--ink);font-size:15px;justify-self:end}
+.turnover-item b,.turnover-item em{font-weight:600;font-size:13px}
+.turnover-item em{font-style:normal;justify-self:end}
+.calc-body h3{font-size:15px}
+.calc-section h3 span{float:right;font-weight:600;font-size:13px}
+.calc-body h3 small{font-size:12px;font-weight:400;color:var(--muted)}
+.calc-row{display:grid;grid-template-columns:.65fr 1.2fr 1.2fr 1.1fr .9fr;gap:6px;text-align:right;border-bottom:1px solid var(--line);padding:10px 0;font-size:13px}
+.calc-row span:first-child{text-align:left}
+.calc-row.caption{font-size:12px}
+.calc-row:last-child{font-weight:700}
+.sample-note{line-height:1.75;color:#5b6a83;background:#f6f8fc;border-radius:10px;padding:14px;font-size:13px}
+.sample-note h3{color:var(--ink);margin-bottom:4px}
+.sample-note .caption{margin-top:6px}
+.session-summary{display:grid;gap:9px;background:#f5f8ff;padding:15px;border-radius:12px;font-size:13px;color:#687993}
+.session-summary b{font-size:16px;color:var(--ink)}
+.cal-days{margin:8px 0 16px}
+.cal-day{display:grid;grid-template-columns:1fr 1.2fr 1.9fr;align-items:center;gap:6px;border-bottom:1px solid var(--line);min-height:40px;padding:8px 2px;font-size:13px}
+.cal-day b{font-weight:550}
+.cal-day span:last-child{text-align:right}
+.cal-hours i{white-space:nowrap;font-style:normal}
+.cal-hours i+i:before{content:" / "}
+.cal-day small{display:block;margin-top:2px}
+.cal-day.caption,.cal-weekend,.cal-unknown{color:#7b879f}
+.cal-holiday b,.cal-half b{color:#a65e13}
+.cal-today span:first-child{font-weight:650;color:var(--blue)}
+.watch-stamp{line-height:1.4;display:grid;gap:3px;justify-items:end}
+.watch-stamp .market-badge{font-size:11px;padding:2px 6px}
+.watch-stamp .price-time,.search-stamp{font-size:11px;color:#77849b}
+.result-row{position:relative;min-height:76px;padding:5px 0 22px}
+.search-stamp{position:absolute;bottom:6px;left:0;pointer-events:none}
+@media(min-width:876px) and (max-width:1160px),(max-width:505px){
+  .turnover-metrics{gap:10px}
+  .turnover-item{gap:3px}
+  .turnover-item strong,.turnover-item b{grid-column:1/-1;justify-self:start}
+  .turnover-item em{grid-row:1;grid-column:2}
+  .turnover-item+.turnover-item{padding-left:11px}
+  .turnover-item b,.turnover-item em{font-size:12px}
+}
+@media(max-width:875px){
+  .watch-row:not(.caption){padding:11px 0;gap:4px 8px}
+  .watch-row .watch-stamp:nth-child(7){grid-column:1/-1;grid-row:2;display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+  .home-head .head-group{gap:9px}
+  .home-head .update{gap:1px}
+  .home-head .market-tabs button{min-width:0;padding:6px 11px}
+  .home-head h1{font-size:21px}
+  .market-time .caption,.session-button{font-size:11.5px}
+  .session-button .market-badge{font-size:11.5px}
+  .index-card .spark{height:42px;bottom:6%}
+  .idx-name small{font-size:10px}
+  .session-strip{margin-bottom:0}
+}
+@media(max-width:680px){
+  .home-head{padding:16px 0 12px}
+  .home-head .update{margin-top:5px}
+  .market-time{justify-items:start}
+  .idx-name{flex-wrap:wrap;gap:3px}
+  .idx-name small{display:block;width:100%;font-size:10px}
+  .index-card .spark{height:33px;bottom:6%}
+  .index-card{padding-bottom:46px;min-height:141px}
+  .session-strip{flex-wrap:wrap;gap:6px}
+  .session-strip .caption{font-size:11px}
+  .market-time .caption,.rank-time,.heat-foot .caption{font-size:10.5px}
+  .global-list small{font-size:11px}
+  .cal-day{font-size:12px;grid-template-columns:1fr 1.2fr 1.55fr}
+  .cal-day span:last-child{max-width:118px;justify-self:end}
+  .cal-hours i{display:block;line-height:1.5}
+  .cal-hours i+i:before{content:none}
+  .session-summary{padding:12px;font-size:11px}
+  .calc-row{font-size:11px;gap:3px}
+  .watch-row:not(.caption){gap:5px 4px}
+}
+@media(max-width:365px){
+  .turnover{font-size:11px}
+  .turnover-item strong{font-size:13px}
+  .turnover-item b,.turnover-item em,.calc-section h3 span{font-size:11px}
+  .calc-row,.calc-row.caption{font-size:10px}
+  .cal-day{font-size:11px}
+  .market-time .caption,.search-stamp,.watch-stamp .price-time{font-size:10px}
+  .session-button,.session-button .market-badge{font-size:11px;gap:4px}
+  .session-button .market-badge{padding:4px 6px}
+}
